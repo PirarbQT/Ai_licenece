@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 139
+names: ['-', '0', '01', '1', '14', '15', '17', '18', '2', '21', '23', '3', '4', '45', '47', '48', '5', '6', '64', '66', '7', '71', '72', '75', '8', '85', '9', '92', '98', 'A01', 'A02', 'A04', 'A06', 'A07', 'A08', 'A09', 'A10', 'A12', 'A13', 'A14', 'A16', 'A18', 'A19', 'A20', 'A21', 'A22', 'A23', 'A24', 'A25', 'A26', 'A28', 'A30', 'A32', 'A33', 'A34', 'A35', 'A36', 'A37', 'A38', 'A39', 'A40', 'A41', 'A42', 'A43', 'A44', 'ATG', 'AYA', 'BETONG', 'BKK', 'BTG', 'CBI', 'CCO', 'CMI', 'CNT', 'CPM', 'CPN', 'CRI', 'CTI', 'KBI', 'KKN', 'KPT', 'KRI', 'KSN', 'LPG', 'LPN', 'MDH', 'MKM', 'MSN', 'NAN', 'NBI', 'NMA', 'NPT', 'NSN', 'NWT', 'PBI', 'PCH', 'PCT', 'PKN', 'PKT', 'PLK', 'PNA', 'PNB', 'PRE', 'PRI', 'PTE', 'PTN', 'RBR', 'RET', 'RNG', 'RYG', 'SBR', 'SKA', 'SKM', 'SKN', 'SKW', 'SNI', 'SNK', 'SPB', 'SPK', 'SRI', 'SRN', 'SSK', 'STI', 'TAK', 'THAILAND', 'TRG', 'TRT', 'UBN', 'UDN', 'UTI', 'UTT', 'YLA', 'auctioned', 'car', 'motocycle', 'motorcycle', 'red', 'white', 'yellow']
+
+roboflow:
+  workspace: muthitas-workspace
+  project: license-plate-rhprw
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/muthitas-workspace/license-plate-rhprw/dataset/2
